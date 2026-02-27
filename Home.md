@@ -96,13 +96,13 @@ $profile:BS_PatrolEvent/BS_HeliConfig.json
 
 | Page | Description |
 |------|-------------|
-| **[[Event Settings](https://claude.ai/chat/Event-Settings)](Event-Settings)** | Master event toggle, timers, player requirements, wreck despawn |
-| **[[Helicopter Settings](https://claude.ai/chat/Helicopter-Settings)](Helicopter-Settings)** | Helicopter class, health, patrol routes, aggression behavior |
-| **[[Difficulty & Combat](https://claude.ai/chat/Difficulty-&-Combat)](Difficulty-&-Combat)** | Turret, missiles, flares, combat states, suppression mode, crash damage |
-| **[[Wreck & Loot System](https://claude.ai/chat/Wreck-&-Loot-System)](Wreck-&-Loot-System)** | Wreck settings, crate types, loot categories, LBMaster integration |
-| **[[Crash Defenders](https://claude.ai/chat/Crash-Defenders)](Crash-Defenders)** | Vanilla zombies, Expansion AI bots, night scaling, despawn logic |
-| **[[Notifications & Markers](https://claude.ai/chat/Notifications-&-Markers)](Notifications-&-Markers)** | Server-wide alerts, Expansion map markers, LBMaster markers, searchlight |
-| **[[FAQ & Troubleshooting](https://claude.ai/chat/FAQ-&-Troubleshooting)](FAQ-&-Troubleshooting)** | Common issues, log locations, coordinate format, compatibility |
+| **[[Event Settings](https://github.com/cjcarw/BS-Patrol-Helicopter/wiki/Event-Settings)](Event-Settings)** | Master event toggle, timers, player requirements, wreck despawn |
+| **[[Helicopter Settings](https://github.com/cjcarw/BS-Patrol-Helicopter/wiki/Helicopter-settings)](Helicopter-Settings)** | Helicopter class, health, patrol routes, aggression behavior |
+| **[[Difficulty & Combat](https://github.com/cjcarw/BS-Patrol-Helicopter/wiki/Difficulty-&-combat)](Difficulty-&-Combat)** | Turret, missiles, flares, combat states, suppression mode, crash damage |
+| **[[Wreck & Loot System](https://github.com/cjcarw/BS-Patrol-Helicopter/wiki/Wreck-&-loot-system)](Wreck-&-Loot-System)** | Wreck settings, crate types, loot categories, LBMaster integration |
+| **[[Crash Defenders](https://github.com/cjcarw/BS-Patrol-Helicopter/wiki/Crash-defenders)](Crash-Defenders)** | Vanilla zombies, Expansion AI bots, night scaling, despawn logic |
+| **[[Notifications & Markers](https://github.com/cjcarw/BS-Patrol-Helicopter/wiki/Notifications-&-markers)](Notifications-&-Markers)** | Server-wide alerts, Expansion map markers, LBMaster markers, searchlight |
+| **[[FAQ & Troubleshooting](https://github.com/cjcarw/BS-Patrol-Helicopter/wiki/FAQ)](FAQ-&-Troubleshooting)** | Common issues, log locations, coordinate format, compatibility |
 
 ---
 
