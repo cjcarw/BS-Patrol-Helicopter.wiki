@@ -199,7 +199,7 @@ Coordinates are strings in the format `"X Y Z"` where:
 
 You can get coordinates in DayZ using:
 
-- **In-game admin tools** (press `F1` in many admin mods to show current position)
+- **In-game admin tools COT-VPP** (press `HOME-INSERT-P` in many admin mods to show current position)
 - **iZurvive map** (right-click → copy coordinates)
 - **DayZ Editor** (place objects and read their coordinates)
 - **Server logs** (player positions are logged periodically)
