@@ -58,12 +58,12 @@ The `HelicopterSettings` block controls the helicopter's identity, durability, a
 
 **Example — Very tanky helicopter (squad fight):**
 ```json
-"HelicopterHealth": 5000
+"HelicopterHealth": 25000
 ```
 
 **Example — Moderate custom health:**
 ```json
-"HelicopterHealth": 1500
+"HelicopterHealth": 10500
 ```
 
 **Example — Use model default (easiest to destroy):**
