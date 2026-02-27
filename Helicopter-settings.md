@@ -307,7 +307,7 @@ The helicopter actively hunts players with high health and long routes:
 ```json
 "HelicopterSettings": {
     "HelicopterClassName": "BS_AH64D_Apache",
-    "HelicopterHealth": 3000,
+    "HelicopterHealth": 25000,
     "AggroWhilePatrolling": 1,
     "PatrolAggroRange": 400.0,
     "PatrolAggroPursue": 1,
