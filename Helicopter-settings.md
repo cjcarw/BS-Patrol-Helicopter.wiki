@@ -50,7 +50,7 @@ The `HelicopterSettings` block controls the helicopter's identity, durability, a
 |---|---|
 | **Type** | Integer |
 | **Default** | `0` (use model default) |
-| **Description** | Custom maximum HP for the helicopter. When set to `0`, the helicopter uses its model's default health value from the DayZ config. When set to any positive value, the mod overrides the default health with this custom value and manages a separate health tracking system internally. |
+| **Description** | Custom maximum HP for the helicopter. When set to `0`, the helicopter uses its model's default health value from the config(20000 HP). When set to any positive value, the mod overrides the default health with this custom value and manages a separate health tracking system internally. |
 
 > **How custom health works:** When `HelicopterHealth` is greater than `0`, the mod creates its own health pool (`m_CustomMaxHealth`) separate from DayZ's built-in entity health. All incoming damage is subtracted from this custom pool. The helicopter's visual damage states (smoke, fire, sparks) are calculated as a percentage of this custom health. At 0 custom HP, the crash sequence begins.
 
